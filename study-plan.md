@@ -65,8 +65,8 @@
 | M2 | ハンズオン手順 | 回1〜3の手順、ダミーデータ、サンプル Skill、各回末の確認5問 | [labs.md](materials/labs.md) | 作成済み |
 | M3 | 判断ノート | D2・D4・D6 の判断基準と例題10問 | [judgment.md](materials/judgment.md) | 作成済み |
 | — | 解答 | M2 と M3 の解答・解説 | [answers.md](materials/answers.md) | 作成済み |
-| M4 | 模擬試験 | 70問、解答と解説は別ファイル | `mock.md`, `mock-answers.md` | 12/18 |
-| M5 | チートシート | 模試の弱点を反映した A4 2枚程度のまとめ | `cheatsheet.md` | 12/19（模試の後） |
+| M4 | 模擬試験 | 70問、解答と解説は別ファイル | [mock.md](materials/mock.md), [mock-answers.md](materials/mock-answers.md) | 作成済み（12/16） |
+| M5 | チートシート | 全ドメインの判断基準のまとめ。末尾の「模試で間違えたところ」欄は模試の後に記入 | [cheatsheet.md](materials/cheatsheet.md) | 作成済み（12/16）。弱点欄は12/19の後に追記 |
 
 **模試の配分**: D1 11問 / D2 14問 / D3 10問 / D4 13問 / D5 10問 / D6 12問
 
